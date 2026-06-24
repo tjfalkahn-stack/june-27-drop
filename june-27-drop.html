@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Join the June 27 drop list and watch the countdown to launch."
+    >
+    <title>June 27 Drop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="drop-page">
+      <section class="hero" aria-labelledby="drop-title">
+        <div class="hero__media" aria-hidden="true"></div>
+
+        <div class="hero__content">
+          <p class="eyebrow">Limited drop</p>
+          <h1 id="drop-title">June 27</h1>
+          <p class="lede">
+            The next release is pulling up soon. Join the list for first access when the drop goes live.
+          </p>
+
+          <div class="countdown" aria-label="Countdown to June 27 drop">
+            <div class="countdown__unit">
+              <span class="countdown__number" data-countdown="days">00</span>
+              <span class="countdown__label">Days</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__number" data-countdown="hours">00</span>
+              <span class="countdown__label">Hours</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__number" data-countdown="minutes">00</span>
+              <span class="countdown__label">Minutes</span>
+            </div>
+            <div class="countdown__unit">
+              <span class="countdown__number" data-countdown="seconds">00</span>
+              <span class="countdown__label">Seconds</span>
+            </div>
+          </div>
+
+          <form
+            class="signup"
+            name="june-27-drop-signup"
+            method="post"
+            data-netlify="true"
+            netlify-honeypot="company"
+          >
+            <input type="hidden" name="form-name" value="june-27-drop-signup">
+            <label class="signup__trap">
+              Company
+              <input name="company" tabindex="-1" autocomplete="off">
+            </label>
+            <label class="signup__label" for="drop-email">Email address</label>
+            <div class="signup__row">
+              <input
+                id="drop-email"
+                name="email"
+                type="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              >
+              <button type="submit">Notify me</button>
+            </div>
+            <p class="signup__message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="drop-details" aria-label="Drop details">
+        <div class="drop-details__inner">
+          <article>
+            <span>01</span>
+            <h2>First Access</h2>
+            <p>Email subscribers get the drop link as soon as it opens.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h2>Limited Run</h2>
+            <p>Quantities are reserved for launch day and released in one window.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h2>June 27</h2>
+            <p>The clock is set for 12:00 AM CT on June 27, 2026.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
